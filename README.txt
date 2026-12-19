@@ -21,7 +21,8 @@ The repository provides the complete interactive simulation, analytical scripts,
 All diagnostic scripts use Python 3 standard-library facilities and Node.js (the verification used Node 22.16.0; a recent Node 20+ is recommended). No npm installation or internet access is needed for command-line reproduction.
 
 2. INTERACTIVE SIMULATION
-The interactive simulation is available through GitHub.
+The interactive simulation can be accessed directly at
+https://mervebaron.github.io/caravanserai-courtyard-simulation/
 
 To run the model locally, retrieve the repository files and retain their original names in the same directory. For example, using Git:
 git clone https://github.com/mervebaron/caravanserai-courtyard-simulation.git
