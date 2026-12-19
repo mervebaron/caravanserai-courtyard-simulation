@@ -1,0 +1,60 @@
+{
+  "note": "Explicitly specified reproducibility route pairs selected during the R2 audit. Original R1 endpoint coordinates were not archived. The western route reproduces all 54 published west-edge route differences; the other four show no changes, as reported, but exact equivalence of endpoints to the original analysis cannot be claimed. Coordinates are metres within the courtyard (x eastwards from west wall, y southwards from north wall).",
+  "routes": [
+    {
+      "name": "western edge",
+      "start_m": [
+        1.0,
+        4.0
+      ],
+      "end_m": [
+        1.0,
+        46.0
+      ]
+    },
+    {
+      "name": "central longitudinal",
+      "start_m": [
+        14,
+        4
+      ],
+      "end_m": [
+        14,
+        46
+      ]
+    },
+    {
+      "name": "eastern longitudinal",
+      "start_m": [
+        25,
+        4
+      ],
+      "end_m": [
+        25,
+        46
+      ]
+    },
+    {
+      "name": "northern cross-court",
+      "start_m": [
+        3,
+        10
+      ],
+      "end_m": [
+        24,
+        10
+      ]
+    },
+    {
+      "name": "southern cross-court",
+      "start_m": [
+        3,
+        40
+      ],
+      "end_m": [
+        24,
+        40
+      ]
+    }
+  ]
+}
