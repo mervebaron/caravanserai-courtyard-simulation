@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "Anatolian Seljuk Caravanserai Courtyard Agent-Based Simulation"
+type: software
+version: 1.0.0
+authors:
+  - given-names: "Aysel Merve"
+    family-names: "Baron"
+    affiliation: "Istanbul Technical University"
+    orcid: "https://orcid.org/0000-0001-7958-2733"
+license: MIT
+repository-code: "https://github.com/mervebaron/caravanserai-courtyard-simulation"
+url: "https://mervebaron.github.io/caravanserai-courtyard-simulation/"
+abstract: "An agent-based simulation of Anatolian Seljuk caravanserai courtyards accompanied by computational reproducibility scripts, reference data, and diagnostic procedures."
+keywords:
+  - agent-based simulation
+  - computational modeling
+  - architectural computing
+  - cultural heritage
+  - caravanserais
+  - spatial accessibility
