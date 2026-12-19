@@ -86,7 +86,7 @@ In the same folder, run:
 Nine conditions x three seeds = 27 one-day runs, each observed at frames 240, 480, 720, 960, 1200 and 1440 (six samples per seed). The original parameters are held fixed except for the indicated one-factor change. Output appears in reproduction_outputs/sensitivity as individual JSON files and summary.json with the means and ranges across three seed means.
 
 Original constants in sketch.js:
-  HUMANS_PER_GROUP_MIN/MAX       = 5 / 10
+  HUMANS_PER_GROUP_MIN/MAX      = 5 / 10
   GROUP_SPAWN_INTERVAL_FRAMES   = 200
   DUR_SHORT, MED, LONG, SLEEP   = 48, 160, 480, 960 update substeps
   HISTORY_DECAY                 = [0.2, 0.4, 0.7]
@@ -110,7 +110,7 @@ Screening alternatives:
 Fixed across the screening: time-of-day PHASE_WEIGHTS; animal-distribution range; goods allocation; room, stall, and parking arrangements; pathfinding; spatial grid and geometric configuration. The screening examines the reported courtyard obstruction measure, not full behavioral robustness. The per-condition mean is the mean of three run means, each based on six sampled frames; range is the minimum and maximum of those three run means.
 
 EXPECTED TWO-DECIMAL MEAN OBSTRUCTION PERCENTAGES
-  Original                        1.95
+  Original                       1.95
   Group sizes 4-8                1.93
   Group sizes 6-10               1.94
   Arrival interval 150           2.01
