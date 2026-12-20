@@ -768,7 +768,7 @@ function drawCampfire() {
       const ang = t * Math.PI * 2 - Math.PI / 2;
       let rx = L.rx;
       let ry = L.ry;
-      const origin = Math.sin(randomBaseFrame * 1.7 + li * 13 + i * 4.3);
+      const flicker = Math.sin(randomBaseFrame * 1.7 + li * 13 + i * 4.3);
       const jitter = 1 + 0.08 * flicker;
       rx *= jitter;
       ry *= jitter;
